@@ -1,0 +1,2 @@
+series -> 1dimensional array    (index)
+dataframe -> 2-dimensional array  (rows->indices(labels))  (columns-> names(labels))

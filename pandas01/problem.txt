@@ -1,0 +1,12 @@
+column, row?
+what type off ?
+missing data?
+
+info()
+method
+
+number of rows and columns 
+column name 
+datatype int64 float64 object 
+not null counts 
+memory usage of the dataframe
